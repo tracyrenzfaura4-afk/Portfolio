@@ -80,7 +80,9 @@ document.addEventListener('DOMContentLoaded', function(){
             images: [
                 { src: 'images/3d-print-1.jpg', title: '3D Printed Sculpture 1' },
                 { src: 'images/3d-print-2.jpg', title: '3D Printed Sculpture 2' },
-                { src: 'images/3d-print-3.jpg', title: '3D Printed Sculpture 3' }
+                { src: 'images/3d-print-3.jpg', title: '3D Printed Sculpture 3' },
+                { src: 'images/3d-print-4.jpg', title: '3D Printed Sculpture 4' },
+                { src: 'images/3d-print-5.jpg', title: '3D Printed Sculpture 5' }
             ]
         },
         {
@@ -94,7 +96,12 @@ document.addEventListener('DOMContentLoaded', function(){
                 { src: 'images/pcb-design-1.jpg', title: 'PCB Design 1' },
                 { src: 'images/pcb-design-2.jpg', title: 'PCB Design 2' },
                 { src: 'images/pcb-design-3.jpg', title: 'PCB Design 3' },
-                { src: 'images/pcb-design-4.jpg', title: 'PCB Design 4' }
+                { src: 'images/pcb-design-4.jpg', title: 'PCB Design 4' },
+                { src: 'images/pcb-design-5.jpg', title: 'PCB Design 5' },
+                { src: 'images/pcb-design-6.jpg', title: 'PCB Design 6' },
+                { src: 'images/pcb-design-7.jpg', title: 'PCB Design 7' },
+                { src: 'images/pcb-design-8.jpg', title: 'PCB Design 8' },
+                { src: 'images/pcb-design-9.jpg', title: 'PCB Design 9' }
             ]
         },
 {
