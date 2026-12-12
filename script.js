@@ -82,7 +82,8 @@ document.addEventListener('DOMContentLoaded', function(){
                 { src: 'images/3d-print-2.jpg', title: '3D Printed Sculpture 2' },
                 { src: 'images/3d-print-3.jpg', title: '3D Printed Sculpture 3' },
                 { src: 'images/3d-print-4.jpg', title: '3D Printed Sculpture 4' },
-                { src: 'images/3d-print-5.jpg', title: '3D Printed Sculpture 5' }
+                { src: 'images/3d-print-5.jpg', title: '3D Printed Sculpture 5' },
+                { src: 'images/3d-print-6.jpg', title: '3D Printed Sculpture 6' }
             ]
         },
         {
